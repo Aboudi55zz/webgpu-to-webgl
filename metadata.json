@@ -1,0 +1,6 @@
+{
+  "name": "متصفح GPU",
+  "description": "متصفح إنترنت مخصص لمعالجة أخطاء محوّل الرسوميات WebGPU وإدارة سياقات GPU والتبويبات الثقيلة",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

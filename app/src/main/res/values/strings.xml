@@ -1,0 +1,34 @@
+<resources>
+    <string name="app_name">متصفح GPU</string>
+    <string name="nav_browser">المتصفح</string>
+    <string name="nav_tabs">التبويبات</string>
+    <string name="nav_gpu">الرسوميات</string>
+    <string name="nav_settings">الإعدادات</string>
+    <string name="url_hint">أدخل عنوان موقع أو ابحث…</string>
+    <string name="action_go">انتقال</string>
+    <string name="action_back">رجوع</string>
+    <string name="action_forward">تقدم</string>
+    <string name="action_reload">إعادة تحميل</string>
+    <string name="action_stop">إيقاف</string>
+    <string name="action_home">الرئيسية</string>
+    <string name="action_free_gpu">تحرير GPU</string>
+    <string name="action_bookmark">إضافة إشارة</string>
+    <string name="action_remove_bookmark">إزالة الإشارة</string>
+    <string name="action_new_tab">تبويب جديد</string>
+    <string name="action_close_tab">إغلاق التبويب</string>
+    <string name="action_hibernate_tab">تعليق التبويب</string>
+    <string name="action_hibernate_others">تعليق التبويبات الأخرى</string>
+    <string name="action_close_heavy">إغلاق التبويبات الثقيلة</string>
+    <string name="action_run_probe">فحص محوّل WebGPU</string>
+    <string name="action_clear_cache">مسح ذاكرة التخزين</string>
+    <string name="action_clear_history">مسح السجل</string>
+    <string name="action_compat_reload">إعادة تحميل بوضع التوافق</string>
+    <string name="action_retry_gpu">إعادة المحاولة</string>
+    <string name="banner_gpu_title">تم اكتشاف تعذّر الوصول إلى محوّل WebGPU</string>
+    <string name="banner_gpu_body">اضغط لتحرير سياقات التبويبات الخلفية وإعادة المحاولة تلقائياً.</string>
+    <string name="cd_hero_banner">رسم توضيحي لمعمارية معالج الرسوميات</string>
+    <string name="cd_adapter_shield">درع حماية محوّل الرسوميات WebGPU</string>
+    <string name="cd_ssl_secure">اتصال آمن HTTPS</string>
+    <string name="cd_ssl_insecure">اتصال غير آمن</string>
+    <string name="cd_desktop_mode">وضع سطح المكتب</string>
+</resources>
